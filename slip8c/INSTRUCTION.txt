@@ -1,0 +1,1 @@
+when passing file as attachment it doesn't work it only works in android 6 or below android 7
