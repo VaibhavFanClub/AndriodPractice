@@ -1,0 +1,3 @@
+1. add images in drawable folder first
+2. add imageview in xml layout
+3. choose uploaded image in drawable (which comes under app_name.app.main)
