@@ -1,0 +1,1 @@
+add margin and reduce width to make the spinner visible
